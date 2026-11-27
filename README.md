@@ -1,10 +1,13 @@
-Shahzaib Shaikh - Portfolio
+#Shahzaib Shaikh - Portfolio
+
 Personal portfolio built with plain HTML, CSS and JavaScript . Content lives in js/data.js; .
 
 Run locally
+
 Open index.html in a browser, or run python3 -m http.server and visit http://localhost:8000.
 
 Deployed
+
 Deployed on using github Vercel
 
 Structure
