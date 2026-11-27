@@ -1,4 +1,4 @@
-#Shahzaib Shaikh - Portfolio
+Shahzaib Shaikh - Portfolio
 
 Personal portfolio built with plain HTML, CSS and JavaScript . Content lives in js/data.js; .
 
