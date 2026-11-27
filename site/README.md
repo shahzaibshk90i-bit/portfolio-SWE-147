@@ -6,8 +6,8 @@ Content lives in `js/data.js`; edit it to update the whole site.
 ## Run locally
 Open `index.html` in a browser, or run `python3 -m http.server` and visit http://localhost:8000.
 
-## Deploy
-Import this repository in Vercel (Framework Preset: Other, no build command, output directory blank).
+## Deployed 
+Deployed on using github Vercel
 
 ## Structure
 - `index.html` page skeleton
