@@ -1,7 +1,7 @@
 # Shahzaib Shaikh - Portfolio
 
-Personal IT portfolio built with plain HTML, CSS and JavaScript (no build step).
-Content lives in `js/data.js`; edit it to update the whole site.
+Personal IT portfolio built with plain HTML, CSS and JavaScript .
+Content lives in `js/data.js`; .
 
 ## Run locally
 Open `index.html` in a browser, or run `python3 -m http.server` and visit http://localhost:8000.
