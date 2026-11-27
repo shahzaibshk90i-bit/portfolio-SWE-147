@@ -1,6 +1,6 @@
 # Shahzaib Shaikh - Portfolio
 
-Personal IT portfolio built with plain HTML, CSS and JavaScript (no build step).
+Personal portfolio built with plain HTML, CSS and JavaScript (no build step).
 Content lives in `js/data.js`; edit it to update the whole site.
 
 ## Run locally
